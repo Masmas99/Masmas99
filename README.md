@@ -9,22 +9,25 @@
 <h1 align="center">Hi, I'm Mashudi</h1>
 
 <p align="center">
-  <strong>Network Engineering Student · Full-Stack Web Developer</strong>
+  <strong>Network Engineering Student · Full-Stack Developer</strong>
 </p>
 
 <p align="center">
-  Building modern web applications, reliable network infrastructure, and endpoint automation solutions.
+  Building modern web applications, network infrastructure, and automation solutions.
 </p>
 
 <p align="center">
   <a href="mailto:masamasmas88@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img
+      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Gmail"
+    />
   </a>
-  <a href="https://instagram.com/feaf.v">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://mashudicloud.me">
-    <img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
+  <a href="https://github.com/Masmas99">
+    <img
+      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub"
+    />
   </a>
 </p>
 
@@ -36,69 +39,79 @@
   <img
     src="https://raw.githubusercontent.com/Masmas99/Masmas99/main/daftpunktocat-guy.gif"
     alt="Daft Punktocat"
-    width="200"
+    width="220"
   />
 </p>
 
-I'm a **Network Engineering** student passionate about combining software engineering, networking, and system automation to build practical real-world tools.
+I'm a Network Engineering student who enjoys turning ideas into real-world digital solutions.
 
-- 🎓 **Education:** Network Engineering (Teknik Jaringan)
-- 💻 **Focus:** Full-Stack Web Development (Laravel, PHP, Vue, Python) & Linux Server Administration
-- 🌐 **Networking:** MikroTik, Cisco, RouterOS, VLAN, Routing, and TCP/IP
-- 🚀 **Currently Exploring:** DevOps, Cloud Infrastructure, and Network & Endpoint Automation
-- 🤝 **Open To:** Web development, networking, and infrastructure collaboration
+My interests sit at the intersection of software development, networking, infrastructure, and automation.
+
+- **Education:** Network Engineering / Teknik Jaringan
+- **Development:** Full-Stack Web
+- **Backend:** Laravel and PHP
+- **Networking:** MikroTik, Cisco, RouterOS, TCP/IP, and network infrastructure
+- **Infrastructure:** Linux, servers, and cloud technologies
+- **Currently exploring:** DevOps, cloud infrastructure, and network automation
+- **Open to:** Interesting web development and networking projects
 
 ---
 
-## Featured Project
+## Current Focus
 
-### 🖥️ [SIMON-PC — Sistem Informasi Monitoring PC](https://github.com/Masmas99/SIMON-PC)
-Platform pemantauan & manajemen komputer endpoint secara realtime berbasis **Laravel 13**, **MySQL**, dan **Python Agent** dengan antarmuka **Claymorphism**.
-
-- **Realtime Monitoring & Live Map:** CPU, RAM, Disk, jaringan, baterai, screenshot layar otomatis, serta pelacakan lokasi perangkat via **Windows Location Service (GPS)** & **Leaflet Map**.
-- **Remote Management:** Restart, Shutdown, Sleep, Lock, Logoff, Wake-on-LAN, dan Broadcast Popup Message.
-- **Silent Deployment:** Instalasi 1 baris PowerShell (`irm ... | iex`), auto-start tanpa jendela CMD, dan auto self-uninstall.
-- **Live Demo:** [mashudicloud.me](https://mashudicloud.me)
+- Building full-stack web applications
+- Learning DevOps and cloud infrastructure
+- Improving network automation skills
+- Developing applications with Laravel and Vue
+- Managing Linux servers and database systems
 
 ---
 
 ## Tech Stack
 
 ### Development
+
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,bootstrap,react,nextjs,vue,python" alt="Development Skills" />
+  <img
+    src="https://skillicons.dev/icons?i=php,laravel,js,html,css,bootstrap,react,nextjs,vue,python"
+    alt="Development Skills"
+  />
 </p>
 
-### Infrastructure & Tools
+### Infrastructure and Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,nginx,git,github,mysql" alt="Infrastructure and Tools" />
+  <img
+    src="https://skillicons.dev/icons?i=linux,nginx,git,github,mysql"
+    alt="Infrastructure and Tools"
+  />
 </p>
 
 ### Networking
-<p>
-  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik" />
-  <img src="https://img.shields.io/badge/RouterOS-1E293B?style=for-the-badge&logo=ubiquiti&logoColor=white" alt="RouterOS" />
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
-  <img src="https://img.shields.io/badge/TCP%2FIP-0F172A?style=for-the-badge&logo=cloudflare&logoColor=white" alt="TCP/IP" />
-  <img src="https://img.shields.io/badge/VLAN%20%26%20Routing-334155?style=for-the-badge&logo=wireshark&logoColor=white" alt="VLAN and Routing" />
-</p>
+
+MikroTik · RouterOS · Cisco · TCP/IP · VLAN · Routing · Network Infrastructure
 
 ---
 
-## GitHub Analytics
+## GitHub Statistics
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Masmas99&theme=github-dark&hide_border=true"
-    height="170"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Masmas99&theme=github-dark-blue&hide_border=true"
+    height="165"
     alt="GitHub Streak"
   />
-  <img
+   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=compact&theme=github_dark&hide_border=true"
-    height="170"
+    height="180"
     alt="Top Languages"
   />
 </p>
+
+
+---
+
+## Profile Summary
 
 <p align="center">
   <img
@@ -107,19 +120,46 @@ Platform pemantauan & manajemen komputer endpoint secara realtime berbasis **Lar
   />
 </p>
 
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masmas99&theme=github_dark"
+    height="180"
+    alt="Top Languages by Repository"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masmas99&theme=github_dark"
+    height="180"
+    alt="Top Languages by Commit"
+  />
+</p>
+
+---
+
+## Experience and Contributions
+
+- Built web applications using Laravel and PHP
+- Developed responsive interfaces with JavaScript and Vue
+- Configured network infrastructure using MikroTik and RouterOS
+- Managed Linux servers and database systems
+- Used Git and GitHub for version control and collaboration
+- Explored automation for software and network infrastructure
+
 ---
 
 ## Connect With Me
 
 <p align="center">
   <a href="mailto:masamasmas88@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img
+      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Gmail"
+    />
   </a>
-  <a href="https://instagram.com/feaf.v">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://mashudicloud.me">
-    <img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <a href="https://github.com/Masmas99">
+    <img
+      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub"
+    />
   </a>
 </p>
 
@@ -128,5 +168,5 @@ Platform pemantauan & manajemen komputer endpoint secara realtime berbasis **Lar
 </p>
 
 <p align="center">
-  Thanks for visiting my profile!
+  Thanks for visiting my profile.
 </p>
