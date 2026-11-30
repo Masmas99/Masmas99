@@ -99,46 +99,35 @@ My interests sit at the intersection of software development, networking, infras
 
 ---
 
-## GitHub Statistics
+## GitHub Analytics & Streak
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Masmas99&theme=github-dark-blue&hide_border=true"
-    height="165"
-    alt="GitHub Streak"
-  />
-   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=compact&theme=github_dark&hide_border=true"
-    height="180"
-    alt="Top Languages"
-  />
+  <img height="175em" src="https://streak-stats.demolab.com?user=Masmas99&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=compact&langs_count=6&theme=github_dark&hide_border=true" alt="Most Used Languages" />
 </p>
 
+<p align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Masmas99&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=donut&langs_count=6&theme=github_dark&hide_border=true" alt="Top Languages Donut" />
+</p>
 
 ---
 
 ## Profile Summary
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masmas99&theme=github_dark"
-    alt="Profile Details"
-  />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masmas99&theme=github_dark" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masmas99&theme=github_dark"
-    height="180"
-    alt="Top Languages by Repository"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masmas99&theme=github_dark"
-    height="180"
-    alt="Top Languages by Commit"
-  />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masmas99&theme=github_dark" alt="Top Languages by Repo" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masmas99&theme=github_dark" alt="Top Languages by Commit" />
 </p>
 
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Masmas99&theme=github_dark" alt="Stats" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masmas99&theme=github_dark&utcOffset=7" alt="Productive Time" />
+</p>
 ---
 
 ## Experience and Contributions
