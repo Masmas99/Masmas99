@@ -116,19 +116,6 @@ My interests sit at the intersection of software development, networking, infras
   />
 </p>
 
-<p align="center">
-  <img
-    height="175em"
-    src="https://github-readme-stats.vercel.app/api?username=Masmas99&show_icons=true&theme=github_dark&hide_border=true"
-    alt="GitHub Stats"
-  />
-  <img
-    height="175em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=donut&langs_count=6&theme=github_dark&hide_border=true"
-    alt="Top Languages Donut"
-  />
-</p>
-
 ---
 
 ## Profile Summary
