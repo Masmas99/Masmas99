@@ -71,7 +71,7 @@ My interests sit at the intersection of software development, networking, infras
 
 ### Development
 
-<p>
+<p align="left">
   <img
     src="https://skillicons.dev/icons?i=php,laravel,js,html,css,bootstrap,react,nextjs,vue,python"
     alt="Development Skills"
@@ -80,7 +80,7 @@ My interests sit at the intersection of software development, networking, infras
 
 ### Infrastructure and Tools
 
-<p>
+<p align="left">
   <img
     src="https://skillicons.dev/icons?i=linux,nginx,git,github,mysql"
     alt="Infrastructure and Tools"
@@ -89,26 +89,44 @@ My interests sit at the intersection of software development, networking, infras
 
 ### Networking
 
-![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
-![RouterOS](https://img.shields.io/badge/RouterOS-E60012?style=for-the-badge&logo=mikrotik&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=wireshark&logoColor=white)
-![VLAN](https://img.shields.io/badge/VLAN-4B8BBE?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Routing](https://img.shields.io/badge/Routing-2C3E50?style=for-the-badge&logo=linux&logoColor=white)
-![Network Infrastructure](https://img.shields.io/badge/Network_Infrastructure-0A66C2?style=for-the-badge&logo=ubiquiti&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik" />
+  <img src="https://img.shields.io/badge/RouterOS-E60012?style=for-the-badge&logo=mikrotik&logoColor=white" alt="RouterOS" />
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+  <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=wireshark&logoColor=white" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/VLAN-4B8BBE?style=for-the-badge&logo=cloudflare&logoColor=white" alt="VLAN" />
+  <img src="https://img.shields.io/badge/Routing-2C3E50?style=for-the-badge&logo=linux&logoColor=white" alt="Routing" />
+  <img src="https://img.shields.io/badge/Network_Infrastructure-0A66C2?style=for-the-badge&logo=ubiquiti&logoColor=white" alt="Network Infrastructure" />
+</p>
 
 ---
 
 ## GitHub Analytics & Streak
 
 <p align="center">
-  <img height="175em" src="https://streak-stats.demolab.com?user=Masmas99&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=compact&langs_count=6&theme=github_dark&hide_border=true" alt="Most Used Languages" />
+  <img
+    height="175em"
+    src="https://streak-stats.demolab.com?user=Masmas99&theme=github-dark-blue&hide_border=true"
+    alt="GitHub Streak"
+  />
+  <img
+    height="175em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=compact&langs_count=6&theme=github_dark&hide_border=true"
+    alt="Most Used Languages"
+  />
 </p>
 
 <p align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Masmas99&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=donut&langs_count=6&theme=github_dark&hide_border=true" alt="Top Languages Donut" />
+  <img
+    height="175em"
+    src="https://github-readme-stats.vercel.app/api?username=Masmas99&show_icons=true&theme=github_dark&hide_border=true"
+    alt="GitHub Stats"
+  />
+  <img
+    height="175em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masmas99&layout=donut&langs_count=6&theme=github_dark&hide_border=true"
+    alt="Top Languages Donut"
+  />
 </p>
 
 ---
@@ -116,18 +134,39 @@ My interests sit at the intersection of software development, networking, infras
 ## Profile Summary
 
 <p align="center">
-  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masmas99&theme=github_dark" alt="Profile Details" />
+  <img
+    width="96%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Masmas99&theme=github_dark"
+    alt="Profile Details"
+  />
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masmas99&theme=github_dark" alt="Top Languages by Repo" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masmas99&theme=github_dark" alt="Top Languages by Commit" />
+  <img
+    width="48%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masmas99&theme=github_dark"
+    alt="Top Languages by Repo"
+  />
+  <img
+    width="48%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masmas99&theme=github_dark"
+    alt="Top Languages by Commit"
+  />
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Masmas99&theme=github_dark" alt="Stats" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masmas99&theme=github_dark&utcOffset=7" alt="Productive Time" />
+  <img
+    width="48%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Masmas99&theme=github_dark"
+    alt="Stats"
+  />
+  <img
+    width="48%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masmas99&theme=github_dark&utcOffset=7"
+    alt="Productive Time"
+  />
 </p>
+
 ---
 
 ## Experience and Contributions
