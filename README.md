@@ -89,7 +89,13 @@ My interests sit at the intersection of software development, networking, infras
 
 ### Networking
 
-MikroTik · RouterOS · Cisco · TCP/IP · VLAN · Routing · Network Infrastructure
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
+![RouterOS](https://img.shields.io/badge/RouterOS-E60012?style=for-the-badge&logo=mikrotik&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=wireshark&logoColor=white)
+![VLAN](https://img.shields.io/badge/VLAN-4B8BBE?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Routing](https://img.shields.io/badge/Routing-2C3E50?style=for-the-badge&logo=linux&logoColor=white)
+![Network Infrastructure](https://img.shields.io/badge/Network_Infrastructure-0A66C2?style=for-the-badge&logo=ubiquiti&logoColor=white)
 
 ---
 
