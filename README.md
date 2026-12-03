@@ -99,16 +99,7 @@
 
 ---
 
-## Experience and Contributions
 
-- Built web applications using Laravel and PHP
-- Developed responsive interfaces with JavaScript and Vue
-- Configured network infrastructure using MikroTik and RouterOS
-- Managed Linux servers and database systems
-- Used Git and GitHub for version control and collaboration
-- Explored automation for software and network infrastructure
-
----
 
 ## Connect With Me
 
