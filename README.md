@@ -9,7 +9,7 @@
 <h1 align="center">Hi, I'm Mashudi</h1>
 
 <p align="center">
-  <strong>Network Engineering Student · Full-Stack Developer</strong>
+  <strong>Network Engineering Student · Full-Stack Web Developer</strong>
 </p>
 
 <p align="center">
