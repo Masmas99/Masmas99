@@ -16,7 +16,7 @@
 
 <p align="left">
   <img
-    src="https://skillicons.dev/icons?i=php,laravel,js,html,css,bootstrap,react,nextjs,vue,python,rust"
+    src="https://skillicons.dev/icons?i=php,laravel,js,html,css,bootstrap,react,nextjs,vue,python"
     alt="Development Skills"
   />
 </p>
