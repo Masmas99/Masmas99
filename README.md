@@ -1,10 +1,10 @@
-<h1 align="center">Hi, I'm Mashudi</h1>
+<h1 align="left">Hi, I'm Mashudi</h1>
 
-<p align="center">
+<p align="left">
   <strong>Network Engineering Student · Full-Stack Web Developer</strong>
 </p>
 
-<p align="center">
+<p align="left">
   Building modern web applications, network infrastructure, and automation solutions.
 </p>
 
@@ -38,16 +38,6 @@ My interests sit at the intersection of software development, networking, infras
 - **Infrastructure:** Linux, servers, and cloud technologies
 - **Currently exploring:** DevOps, cloud infrastructure, and network automation
 - **Open to:** Interesting web development and networking projects
-
----
-
-## Current Focus
-
-- Building full-stack web applications
-- Learning DevOps and cloud infrastructure
-- Improving network automation skills
-- Developing applications with Laravel and Vue
-- Managing Linux servers and database systems
 
 ---
 
