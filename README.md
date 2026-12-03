@@ -1,11 +1,3 @@
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Masmas99/Masmas99/main/guf.gif"
-    alt="Coding animation"
-    width="100%"
-  />
-</p>
-
 <h1 align="center">Hi, I'm Mashudi</h1>
 
 <p align="center">
@@ -34,14 +26,6 @@
 ---
 
 ## About Me
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Masmas99/Masmas99/main/daftpunktocat-guy.gif"
-    alt="Daft Punktocat"
-    width="220"
-  />
-</p>
 
 I'm a Network Engineering student who enjoys turning ideas into real-world digital solutions.
 
