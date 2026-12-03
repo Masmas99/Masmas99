@@ -8,37 +8,6 @@
   Building modern web applications, network infrastructure, and automation solutions.
 </p>
 
-<p align="left">
-  <a href="mailto:masamasmas88@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Gmail"
-    />
-  </a>
-  <a href="https://github.com/Masmas99">
-    <img
-      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub"
-    />
-  </a>
-</p>
-
----
-
-## About Me
-
-I'm a Network Engineering student who enjoys turning ideas into real-world digital solutions.
-
-My interests sit at the intersection of software development, networking, infrastructure, and automation.
-
-- **Education:** Network Engineering / Teknik Jaringan
-- **Development:** Full-Stack Web
-- **Backend:** Laravel and PHP
-- **Networking:** MikroTik, Cisco, RouterOS, TCP/IP, and network infrastructure
-- **Infrastructure:** Linux, servers, and cloud technologies
-- **Currently exploring:** DevOps, cloud infrastructure, and network automation
-- **Open to:** Interesting web development and networking projects
-
 ---
 
 ## Tech Stack
